@@ -9,7 +9,7 @@
 - Puerto **8082**. Expone `/products`. Base H2 propia en modo archivo: `jdbc:h2:file:./data/products-replica`.
 - Forma parte de un sistema de tres servicios: `bff-product-service` (8080), `bl-product-service` (8081, principal) y `bl-product-service-replicate` (8082, réplica). El BFF escribe aquí después del principal y solo lee de aquí cuando el principal falla o su circuito está abierto. El contrato es idéntico al del principal.
 - Trabajo grupal de la asignatura Arquitectura de Cloud Computing (Universidad Católica de Cuenca). Integrantes: Dennis Perez y Juan Santacruz.
-- Stack: IntelliJ IDEA, Gradle (Kotlin DSL), Java 25, Spring Boot 3.5.x (ver README para la versión mínima; **nunca 4.x**, el enunciado pide Spring Boot 3), Spring Web, Spring Data JPA, H2, Bean Validation opcional.
+- Stack: IntelliJ IDEA, Gradle (Groovy DSL), Java 25, Spring Boot 4.2.x, Spring Web, Spring Data JPA, H2, Bean Validation opcional.
 
 ## 2. Cómo debes ayudar (obligatorio)
 
